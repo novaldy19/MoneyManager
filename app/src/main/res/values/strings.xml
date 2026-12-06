@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Money Manager</string>
+    <string name="app_tagline">Pencatat keuangan</string>
+
+    <!-- Umum -->
+    <string name="btn_save">Simpan</string>
+    <string name="btn_cancel">Batal</string>
+    <string name="btn_delete">Hapus</string>
+    <string name="btn_edit">Ubah</string>
+    <string name="none">-</string>
+    <string name="err_no_app">Tidak ada aplikasi yang dapat menangani aksi ini</string>
+    <string name="err_not_found">Transaksi tidak ditemukan</string>
+    <string name="chooser_share">Bagikan lewat…</string>
+
+    <!-- Main -->
+    <string name="nav_open">Buka menu navigasi</string>
+    <string name="nav_close">Tutup menu navigasi</string>
+    <string name="nav_home">Beranda</string>
+    <string name="nav_add">Tambah transaksi</string>
+    <string name="nav_platform">Info platform Android</string>
+    <string name="nav_about">Tentang aplikasi</string>
+    <string name="nav_other">Lainnya</string>
+    <string name="nav_share_app">Bagikan aplikasi</string>
+    <string name="tab_all">Semua</string>
+    <string name="tab_income">Pemasukan</string>
+    <string name="tab_expense">Pengeluaran</string>
+    <string name="label_balance">Saldo</string>
+    <string name="summary_income">Masuk: %1$s</string>
+    <string name="summary_expense">Keluar: %1$s</string>
+    <string name="summary_ratio">Pengeluaran %1$.1f%% dari pemasukan</string>
+    <string name="summary_hint">Ketuk 2x: sembunyikan nominal • Tekan lama: menu</string>
+    <string name="amount_hidden">Rp ••••••</string>
+    <string name="cd_add_transaction">Tambah transaksi</string>
+    <string name="cd_item_menu">Menu transaksi</string>
+    <string name="empty_list">Belum ada transaksi.\nKetuk tombol + untuk menambah.</string>
+    <string name="item_subtitle">%1$s • %2$s</string>
+    <string name="msg_press_back_again">Tekan Back sekali lagi untuk keluar</string>
+    <string name="msg_copied">Ringkasan disalin ke clipboard</string>
+    <string name="cab_selected">%1$d dipilih</string>
+
+    <!-- Menu -->
+    <string name="menu_share_summary">Bagikan ringkasan</string>
+    <string name="menu_sort">Urutkan</string>
+    <string name="sort_date_desc">Terbaru dulu</string>
+    <string name="sort_date_asc">Terlama dulu</string>
+    <string name="sort_amount_desc">Nominal terbesar</string>
+    <string name="menu_clear_all">Hapus semua data</string>
+    <string name="menu_about">Tentang</string>
+    <string name="ctx_title">Ringkasan</string>
+    <string name="ctx_share">Bagikan ringkasan</string>
+    <string name="ctx_copy">Salin ke clipboard</string>
+    <string name="ctx_toggle_hide">Tampil / sembunyikan nominal</string>
+
+    <!-- Dialog -->
+    <string name="dlg_delete_title">Hapus transaksi?</string>
+    <string name="dlg_delete_msg">Transaksi \"%1$s\" akan dihapus permanen.</string>
+    <string name="dlg_delete_many_msg">%1$d transaksi terpilih akan dihapus permanen.</string>
+    <string name="dlg_clear_title">Hapus semua data?</string>
+    <string name="dlg_clear_msg">Seluruh transaksi akan dihapus dan tidak bisa dikembalikan.</string>
+    <string name="dlg_discard_title">Buang perubahan?</string>
+    <string name="dlg_discard_msg">Data yang sudah Anda isi belum disimpan.</string>
+    <string name="dlg_discard_ok">Buang</string>
+
+    <!-- Pesan hasil aksi -->
+    <string name="msg_added">Transaksi \"%1$s\" ditambahkan</string>
+    <string name="msg_updated">Transaksi \"%1$s\" diperbarui</string>
+    <string name="msg_deleted">Transaksi \"%1$s\" dihapus</string>
+    <string name="msg_deleted_many">%1$d transaksi dihapus</string>
+    <string name="msg_cleared">Semua transaksi dihapus</string>
+    <string name="msg_received_shared">Teks dari aplikasi lain dimasukkan ke catatan</string>
+
+    <!-- Form -->
+    <string name="title_add">Tambah transaksi</string>
+    <string name="title_edit">Ubah transaksi</string>
+    <string name="title_detail">Detail transaksi</string>
+    <string name="hint_title">Judul transaksi</string>
+    <string name="hint_amount">Nominal</string>
+    <string name="hint_note">Catatan (opsional)</string>
+    <string name="label_type">Jenis</string>
+    <string name="label_category">Kategori</string>
+    <string name="label_datetime">Tanggal &amp; waktu</string>
+    <string name="label_recurring">Transaksi rutin (bulanan)</string>
+    <string name="label_important">Tandai penting</string>
+    <string name="label_flags">Atribut</string>
+    <string name="type_income">Pemasukan</string>
+    <string name="type_expense">Pengeluaran</string>
+    <string name="necessity_format">Tingkat kebutuhan: %1$d / 5</string>
+    <string name="flag_recurring">Rutin bulanan</string>
+    <string name="flag_important">Penting</string>
+    <string name="err_title_required">Judul wajib diisi</string>
+    <string name="err_amount_invalid">Nominal harus berupa angka lebih dari 0</string>
+
+    <!-- Detail & berbagi -->
+    <string name="btn_share">Bagikan transaksi</string>
+    <string name="btn_search_web">Cari di web</string>
+    <string name="btn_send_email">Kirim lewat email</string>
+    <string name="share_tx_subject">Catatan transaksi Money Manager</string>
+    <string name="share_tx_body">Transaksi: %1$s\nJenis: %2$s\nNominal: %3$s\nKategori: %4$s\nWaktu: %5$s</string>
+    <string name="share_summary_subject">Ringkasan keuangan Money Manager</string>
+    <string name="share_summary_body">Ringkasan Money Manager\nSaldo: %1$s\nPemasukan: %2$s\nPengeluaran: %3$s\nJumlah transaksi: %4$d</string>
+    <string name="share_app_text">Coba Money Manager, aplikasi pencatat keuangan sederhana untuk mahasiswa!</string>
+
+    <!-- Tentang -->
+    <string name="about_version">Versi 1.0 • Tugas 1 Pemrograman Android</string>
+    <string name="about_description"><b>Money Manager</b> adalah aplikasi pencatat pemasukan dan pengeluaran untuk mahasiswa. Aplikasi ini dibuat sebagai <i>studi kasus</i> yang menerapkan seluruh materi Pemrograman Android Sesi 1 sampai Sesi 5.</string>
+    <string name="about_author_title">Pembuat</string>
+
+    <string name="about_author">Dwi Novaldy Asharysahdeini • NIM 240401010177\nProgram Studi PJJ Informatika S1\nUniversitas Siber Asia</string>
+    <string name="about_site_text">Informasi kampus: www.unsia.ac.id</string>
+    <string name="about_site_url">https://unsia.ac.id</string>
+    <string name="about_email">mahasiswa@example.com</string>
+    <string name="about_email_subject">Masukan untuk Money Manager</string>
+    <string name="about_email_body">Halo, saya ingin memberi masukan untuk aplikasi Money Manager:\n</string>
+    <string name="about_map_title">Penerapan materi per sesi</string>
+    <string name="map_s1_head">Sesi 1</string>
+    <string name="map_s1">Pengantar Android: halaman Info Platform (stack, versi, sensor, komponen aplikasi, tantangan).</string>
+    <string name="map_s2_head">Sesi 2</string>
+    <string name="map_s2">Build first app &amp; UI: Android Studio/Gradle, ConstraintLayout, LinearLayout, ScrollView, TextView, resource &amp; dp/sp, Logcat, event handler, layout landscape.</string>
+    <string name="map_s3_head">Sesi 3</string>
+    <string name="map_s3">Activity &amp; Intent: explicit &amp; implicit intent, extras, result, lifecycle, instance state, intent filter.</string>
+    <string name="map_s4_head">Sesi 4</string>
+    <string name="map_s4">Debugging &amp; testing: Log tiap lifecycle, breakpoint, JUnit (local unit test), library AndroidX.</string>
+    <string name="map_s5_head">Sesi 5</string>
+    <string name="map_s5">Interaksi pengguna: tombol, FAB, gesture, input controls, menu, dialog, picker, navigasi (drawer, tab, Up/Back), RecyclerView.</string>
+    <string name="btn_open_site">Buka situs kampus</string>
+    <string name="btn_email_dev">Kirim email ke pembuat</string>
+    <string name="btn_share_app">Bagikan aplikasi</string>
+
+
+    <string name="platform_ecosystem_title">Ekosistem Android</string>
+    <string name="platform_ecosystem">Android adalah sistem operasi mobile berbasis <b>Linux kernel</b> dengan antarmuka layar sentuh. Digunakan di lebih dari 80% smartphone, juga di jam tangan, TV, dan mobil. Aplikasi didistribusikan lewat <i>Google Play</i> dan dikembangkan dengan Android SDK (tools, library, emulator, dokumentasi, contoh kode) serta Android Studio.</string>
+    <string name="platform_stack_title">Android stack (ketuk layer untuk detail)</string>
+    <string name="platform_device_title">Perangkat &amp; versi Android Anda</string>
+    <string name="device_info_format">Perangkat: %1$s %2$s\nAndroid %3$s (%4$s) • API %5$d\nResolusi layar: %6$d x %7$d px\nKepadatan: %8$.1f (lebar %9$d dp)\nSensor tersedia: %10$d</string>
+    <string name="platform_components_title">Komponen aplikasi</string>
+    <string name="platform_components">• <b>Activity</b>: satu layar dengan UI (MainActivity, AddTransactionActivity, …)\n• <b>Service</b>: pekerjaan latar belakang\n• <b>Broadcast Receiver</b>: menerima pengumuman sistem\n• <b>Content Provider</b>: berbagi data antar aplikasi\n• <b>Intent</b>: pesan untuk memulai komponen\n• <b>AndroidManifest.xml</b>: deskripsi aplikasi untuk sistem</string>
+    <string name="platform_challenges_title">Tantangan pengembangan</string>
+    <string name="platform_challenges">• Banyak ukuran layar, densitas, dan versi Android (fragmentasi)\n• Performa dan keterbatasan baterai\n• Keamanan dan izin akses data\n• Kompatibilitas mundur: itulah gunanya library AndroidX</string>
+</resources>

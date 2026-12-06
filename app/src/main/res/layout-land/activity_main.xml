@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".ui.DetailActivity">
+
+    <include layout="@layout/include_toolbar" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal">
+
+        <ScrollView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="@dimen/spacing_large">
+
+                <TextView
+                    android:id="@+id/tv_detail_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="@dimen/text_title"
+                    android:textStyle="bold"
+                    tools:text="Makan siang warteg" />
+
+                <TextView
+                    android:id="@+id/tv_detail_amount"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="@dimen/text_balance"
+                    android:textStyle="bold"
+                    tools:text="- Rp 18.000" />
+
+                <TextView
+                    android:id="@+id/tv_detail_type"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="@dimen/text_body"
+                    tools:text="Pengeluaran" />
+
+                <TextView
+                    style="@style/Label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/label_category" />
+
+                <TextView
+                    android:id="@+id/tv_detail_category"
+                    style="@style/Value"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    tools:text="Makanan" />
+
+                <TextView
+                    style="@style/Label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/label_datetime" />
+
+                <TextView
+                    android:id="@+id/tv_detail_datetime"
+                    style="@style/Value"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    tools:text="27 Nov 2026 • 08:10" />
+
+                <TextView
+                    style="@style/Label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/label_flags" />
+
+                <TextView
+                    android:id="@+id/tv_detail_flags"
+                    style="@style/Value"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    tools:text="Penting • Kebutuhan 4 / 5" />
+
+                <TextView
+                    style="@style/Label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/hint_note" />
+
+                <!-- autoLink: URL, email, dan nomor telepon di catatan otomatis bisa diketuk -->
+                <TextView
+                    android:id="@+id/tv_detail_note"
+                    style="@style/Value"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:autoLink="web|email|phone"
+                    android:textIsSelectable="true"
+                    tools:text="Referensi: https://developer.android.com" />
+            </LinearLayout>
+        </ScrollView>
+
+        <ScrollView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="@dimen/spacing_large">
+
+                <Button
+                    android:id="@+id/btn_share"
+                    style="?attr/materialButtonOutlinedStyle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/btn_share" />
+
+                <Button
+                    android:id="@+id/btn_web"
+                    style="?attr/materialButtonOutlinedStyle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/btn_search_web" />
+
+                <Button
+                    android:id="@+id/btn_email"
+                    style="?attr/materialButtonOutlinedStyle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/btn_send_email" />
+
+                <Button
+                    android:id="@+id/btn_edit"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_medium"
+                    android:text="@string/btn_edit" />
+
+                <Button
+                    android:id="@+id/btn_delete"
+                    style="@style/Widget.Material3.Button.TonalButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/btn_delete" />
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+</LinearLayout>

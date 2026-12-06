@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Nilai kategori ini juga dipakai sebagai data tersimpan -->
+    <string-array name="categories_expense">
+        <item>Makanan</item>
+        <item>Transportasi</item>
+        <item>Pendidikan</item>
+        <item>Hiburan</item>
+        <item>Belanja</item>
+        <item>Lainnya</item>
+    </string-array>
+
+    <string-array name="categories_income">
+        <item>Uang Saku</item>
+        <item>Beasiswa</item>
+        <item>Freelance</item>
+        <item>Lainnya</item>
+    </string-array>
+
+    <!-- Android stack, urut dari atas ke bawah -->
+    <string-array name="android_stack_names">
+        <item>1. System Apps &amp; User Apps</item>
+        <item>2. Java API Framework</item>
+        <item>3. Native C/C++ Libraries &amp; Android Runtime</item>
+        <item>4. Hardware Abstraction Layer (HAL)</item>
+        <item>5. Linux Kernel</item>
+    </string-array>
+
+    <string-array name="android_stack_details">
+        <item>Aplikasi sistem (telepon, kontak, SMS) dan aplikasi pengguna seperti Money Manager. Aplikasi sistem tidak punya status khusus.</item>
+        <item>Seluruh fitur OS tersedia lewat API Java: View, Notification Manager, Activity Manager untuk lifecycle &amp; navigasi.</item>
+        <item>Library native C/C++ untuk komponen inti sistem. Tiap aplikasi berjalan di proses sendiri dengan instance Android Runtime sendiri.</item>
+        <item>Antarmuka standar yang membuka kemampuan hardware sebagai library, mis. kamera dan modul bluetooth.</item>
+        <item>Threading, manajemen memori tingkat rendah, fitur keamanan, dan driver perangkat.</item>
+    </string-array>
+</resources>

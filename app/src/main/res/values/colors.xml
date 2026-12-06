@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="brand_primary">#0B4F8A</color>
+    <color name="brand_on_primary">#FFFFFF</color>
+    <color name="brand_primary_container">#D3E4FF</color>
+    <color name="brand_on_primary_container">#000000</color>
+    <color name="brand_secondary">#F2B705</color>
+    <color name="brand_on_secondary">#241A00</color>
+    <color name="brand_secondary_container">#FFE9A8</color>
+    <color name="brand_on_secondary_container">#231B00</color>
+
+    <color name="income">#1B7F3B</color>
+    <color name="expense">#BA1A1A</color>
+
+    <color name="layer_apps">#1155CC</color>
+    <color name="layer_framework">#2E7D32</color>
+    <color name="layer_native">#4527A0</color>
+    <color name="layer_hal">#8D4E00</color>
+    <color name="layer_kernel">#424242</color>
+</resources>
